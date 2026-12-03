@@ -219,6 +219,7 @@ Caddy 2 serves the static React build, reverse-proxies `/api/*` to FastAPI insid
 
 ## 8. Full Documentation Index
 
+- **[docs/project-overview.md](docs/project-overview.md)** — Project summary: what GroundEd does, ground rules, setup, workflow and known gaps
 - **[docs/use-cases.md](docs/use-cases.md)** — Problem statement, personas, Jobs to be Done, instructor journey map, main use case, and edge cases
 - **[docs/architecture.md](docs/architecture.md)** — System overview, RAG & Registry pipeline, sequence diagram, and Vultr deployment architecture ([docs/architecture.png](docs/architecture.png) / [docs/architecture.svg](docs/architecture.svg))
 - **[docs/user-flow.md](docs/user-flow.md)** — User flows, route map, report content model, and screen-by-screen visual walkthrough (`docs/screenshots/`)
